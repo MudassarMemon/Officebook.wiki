@@ -16,6 +16,24 @@
 | `updated_at`      | datetime  | not null                  |
 
 
+### `posts`
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | bigint    | not null, primary key          |
+| `user_id`    | bigint    | not null, foreign key, indexed |
+| `body`       | string    | not null                       |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
 
+
+### `comments`
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | bigint    | not null, primary key          |
+| `user_id`    | bigint    | not null, foreign key, indexed |
+| `post_id`    | bigint    | not null, foreign key, indexed |
+| `body`       | string    | not null                       |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
 
 
