@@ -7,6 +7,7 @@
 | `email`           | string    | not null, indexed, unique |
 | `first_name`      | string    | not null                  |
 | `last_name`       | string    | not null                  |
+| `gender`          | string    | not null                  |
 | `birthdate`       | date      | not null                  |
 | `bio`             | text      |                           |
 | `password_digest` | string    | not null, unique          |
