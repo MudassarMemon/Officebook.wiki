@@ -1,7 +1,6 @@
 ## Postgres Database
 
 ### `users`
-
 | column name       | data type | details                   |
 |-------------------|-----------|---------------------------|
 | `id`              | bigint    | not null, primary key     |
@@ -15,10 +14,10 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-* has_many posts
-* has_many comments
-* has_many likes
-* has_many friends
+* has_many `posts`
+* has_many `comments`
+* has_many `likes`
+* has_many `friends`
 
 ### `posts`
 | column name  | data type | details                        |
@@ -29,8 +28,9 @@
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
-* has_many posts
-* has_many posts
+* belongs_to `user`
+* has_many `likes`
+* has_many `comments`
 
 ### `comments`
 | column name  | data type | details                        |
@@ -42,15 +42,20 @@
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
+* belongs_to `user`
+* belongs to `post`
 
 ### `likes`
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | `id`         | bigint    | not null, primary key          |
 | `user_id`    | bigint    | not null, foreign key, indexed |
-| `content_id` | bigint    | not null, foreign key, indexed |
+| `post_id`    | bigint    | not null, foreign key, indexed |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
+
+* belongs to `user`
+* belongs to `post`
 
 ### `friends`
 | column name  | data type | details                        |
@@ -60,3 +65,5 @@
 | `friend_id`  | bigint    | not null, foreign key, indexed |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
+* belongs_to `user`
+* belongs_to `friend`
