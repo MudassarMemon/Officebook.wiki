@@ -3,7 +3,7 @@
    - AWS
 
 ### 2. *Authentication:*
-   - New account creation (email, password, first name, last name, age, gender)
+   - New account creation (email, password, first name, last name, age)
    - Users can log in/log out
    - Demo login
    - Certain features require verification of current user logged in
