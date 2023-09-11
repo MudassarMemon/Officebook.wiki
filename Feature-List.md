@@ -1,5 +1,3 @@
-## Feature List
-
 ### 1. *Hosting:*
    - Render
    - AWS
