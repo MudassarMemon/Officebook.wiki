@@ -1,8 +1,8 @@
 Welcome to the FaceSpace wiki!
 
-# FaceSpace Design Documents
+#Design Documents
 
-[Facespace]()
+## [Facespace]()
 
 + [Feature List](feature-list)
 + [Database Schema](database-schema)
