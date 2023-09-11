@@ -1,6 +1,6 @@
 Welcome to the FaceSpace wiki!
 
-#FaceSpace Design Documents
+# FaceSpace Design Documents
 
 [Facespace]()
 
