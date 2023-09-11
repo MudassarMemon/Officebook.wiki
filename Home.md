@@ -1,4 +1,4 @@
-Welcome to the FaceSpace wiki!
+Welcome to the Facespace wiki!
 
 # Design Documents
 
