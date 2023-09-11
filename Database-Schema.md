@@ -15,6 +15,10 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
+* has_many posts
+* has_many comments
+* has_many likes
+* has_many friends
 
 ### `posts`
 | column name  | data type | details                        |
@@ -25,6 +29,8 @@
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
+* has_many posts
+* has_many posts
 
 ### `comments`
 | column name  | data type | details                        |
