@@ -1,18 +1,17 @@
 * `/`
-
-    * If Logged Out
+    * Logged out?
         * `/login`
-            * SignInPage
+            * Sign In Page
     * If Logged In
         * `/`
-            *  SplashPage
-            *  Navigation
-            *  Newsfeed
+            *  Splash
+            *  NavBar
+            *  Feed
             *  PostsIndex
             *  CommentsIndex
 
 * `/users/:userId`
-    * Navigation
+    * NavBar
     * ProfileIndex
     * PostsIndex
     * CommentsIndex
