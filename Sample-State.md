@@ -1,3 +1,4 @@
+.
 {
     entities:{
         users:{
@@ -16,7 +17,8 @@
             1:{
                 id:1,
                 userId: 1,
-                content: 'Me think, why waste time say lot word, when few word do trick. When me president they see. They see'
+                content: 'Me think, why waste time say lot word, when few word do trick. 
+                          When me president they see. They see'
             },
             2:{
                 id:2,
