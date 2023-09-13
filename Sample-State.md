@@ -1,5 +1,3 @@
-
-
 {
     entities: {
         users: {
@@ -11,7 +9,6 @@
                 bio:  'No, its not Ashton Kutcher. Its Kevin Malone',
                 birthday:  '1979-05-04',
                 gender:  'male'
-
             }
         },
         posts: {
