@@ -12,8 +12,8 @@
             *  CommentsIndex
 
 * `/users/:userId`
-*     Navigation
-*     ProfileIndex
-*     PostsIndex
-*     CommentsIndex
-*     FriendsIndex
+    * Navigation
+    * ProfileIndex
+    * PostsIndex
+    * CommentsIndex
+    * FriendsIndex
