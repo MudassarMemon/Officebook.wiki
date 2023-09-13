@@ -1,37 +1,26 @@
 ### `users`
 
-* `/`
-    * Logged out?
-        * `/login`
-            * SessionForm
-    * Logged In?
-        * `/`
-            *  Splash
-            *  NavBar
-            *  MainFeed
-                *  PostsForm
-                *  PostsIndex
-                    *  CommentsIndexItem
-                    *  CommentsForm
+* `GET /users/:userId`
+* `POST /users/:userId`
+* `GET /users/:userId`
+* `GET /users/:userId`
 
 ### `session`
 
 * `/users/:userId`
-    * NavBar
-    * Profile Component
-        * FriendsIndex
-        * PostsIndex
-        * PostsForm
-            * CommentsIndex
-            * CommentsForm
 
 ### `posts`
 
+* `/users/:userId`
 
 ### `comments`
 
+* `/users/:userId`
 
 ### `likes`
 
+* `/users/:userId`
 
-### `friends`  
+### `friends`
+
+* `/users/:userId`
