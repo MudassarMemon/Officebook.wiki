@@ -1,18 +1,20 @@
 * `/`
-    * Logged out?
+    * Logged out? Redirect to Sign 
         * `/login`
-            * Sign In Page
+            * SessionForm
     * If Logged In
         * `/`
             *  Splash
             *  NavBar
-            *  Feed
-            *  PostsIndex
-            *  CommentsIndex
+            *  MainFeed
+                *  PostsForm
+                *  PostsIndex
+                    *  CommentsIndexItem
+                    *  CommentsForm
 
 * `/users/:userId`
     * NavBar
-    * ProfileIndex
+    * Profile Component
     * PostsIndex
     * CommentsIndex
     * FriendsIndex
