@@ -11,8 +11,7 @@
                 gender: 'male'
 
             }
-        }
-
+        },
         posts:{
             1:{
                 id:1,
@@ -29,8 +28,7 @@
                 userId:4,
                 content: "I miss myspace"
             }
-        }
-
+        },
         friends:{
             1:{
                 id: 1,
@@ -41,12 +39,8 @@
                 id:2,
                 userId: 1,
                 friendId: 6,
-
-            },
-
-
-        }
-
+            }
+        },
         likes:{
             1:{
                 id:1,
@@ -58,15 +52,14 @@
                 userId:6,
                 postId:1
             }
-        }
-
+        },
         comments:{
             1:{
                 id:1,
                 userId:1,
                 postId:6,
                 body: "Hmm, that's an interesting perspective."
-            }
+            },
             2:{
                 id:2,
                 userId:4,
@@ -74,18 +67,15 @@
                 body: "Love your post!"
             }
         }
-    }
-
+    },
     ui:{
         modal: true/false,
         loading:false
-    }
-
+    },
     errors:{
         createUserError: ['That email is already taken'],
-        loginError:['Invalid combination of email and password ']
-    }
-
+        loginError: ['Invalid combination of email and password ']
+    },
     session:{
         currentUserId: 1
     }
