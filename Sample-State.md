@@ -13,6 +13,11 @@
             }
         },
         posts: {
+           1: {
+                id: 1,
+                userId:  1,
+                content:  'Me think, why waste time'
+            },
             2: {
                 id: 2,
                 userId: 6,
