@@ -1,5 +1,5 @@
 ## Description
-Facespace is intended to be a clone of Facebook. 
+Facespace is intended to be a clone of Facebook.
 
 ### 1. *Hosting:*
    - Render
