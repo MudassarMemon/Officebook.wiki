@@ -10,7 +10,7 @@
 | `gender`          | string    | not null                  |
 | `birthday`        | date      | not null                  |
 | `bio`             | text      |                           |
-| `password_digest` | string    | not null, unique          |
+| `password_digest` | string    | not null, indexed, unique |
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
