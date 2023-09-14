@@ -1,31 +1,35 @@
 ### `users`
 
-* `GET /users/:userId` - Show user's profile page
-* `POST /users' - Create a new user
+* `GET /api/users/:userId` - Show user's profile page
+* `POST /api/users' - Create a new user
 
 ### `session`
 
-* `GET /session` - Responds with current user info if signed in
-* `POST /session` - Logs in a user
-* `DELETE /session` - Logs out a user
+* `GET /api/session` - Responds with current user info if signed in
+* `POST /api/session` - Logs in a user
+* `DELETE /api/session` - Logs out a user
 
 ### `posts`
 
-* `GET /users/:userId/posts` - Shows posts on user's profile page
-* `POST /users/:userId/posts` - Creates post on user's profile page
-* `PATCH /users/:userId/posts` - Updates post on user's profile page
-* `DELETE /users/:userId/posts` - Destroys post on user's profile page
-* `GET /posts - Shows posts on main feed 
-* `GET /posts - Shows posts on main feed 
+* `GET /api/posts` - Shows posts
+* `POST /api/posts` - Creates post
+* `PATCH /api/posts/:post_id` - Updates post
+* `DELETE /api/posts/:post_id` - Destroys post
 
 ### `comments`
 
-* `/users/:userId`
+* `GET /api/comments` - Shows comments
+* `POST /api/comments` - Creates comment
+* `PATCH /api/comments/:comment_id` - Updates comment
+* `DELETE /api/comments/:comment_id` - Destroys comment
 
 ### `likes`
 
-* `/users/:userId`
+* `POST /api/likes` - Creates like
+* `DELETE /api/likes/:like_id` - Destroys like
 
 ### `friends`
 
-* `/users/:userId`
+* `GET /api/friends` - Shows friends
+* `POST /api/friends Creates (Adds) friend
+* `DELETE /api/friends/:friend_id` - Destroys (removes) friend
