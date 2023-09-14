@@ -18,7 +18,7 @@
 * has_many `:posts`
 * has_many `:comments`
 * has_many `:likes`
-* has_many `:friends` through `:friends` source `user_id`
+* has_many `:friends` through `:friend` source `user_id`
 
 ### `posts`
 | column name  | data type | details                        |
