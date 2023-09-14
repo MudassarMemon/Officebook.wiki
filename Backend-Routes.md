@@ -31,5 +31,5 @@
 ### `friends`
 
 * `GET /api/friends` - Shows friends
-* `POST /api/friends Creates (Adds) friend
+* `POST /api/friends` - Creates (Adds) friend
 * `DELETE /api/friends/:friend_id` - Destroys (removes) friend
