@@ -1,4 +1,4 @@
-## Postgres
+## PostgreSQL
 
 ### `users`
 | column name       | data type | details                   |
