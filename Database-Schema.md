@@ -74,6 +74,7 @@
 | `id`         | bigint    | not null, primary key          |
 | `user_id`    | bigint    | not null, foreign key, indexed |
 | `friend_id`  | bigint    | not null, foreign key, indexed |
+| `status`     | string    | not null                       |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
@@ -87,7 +88,8 @@
 |--------------|-----------|--------------------------------|
 | `id`         | bigint    | not null, primary key          |
 | `user_id`    | bigint    | not null, foreign key, indexed |
-
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
 * belongs_to `:user`
     * `user_id` references `:users`
 * has_many `:posts`
