@@ -5,7 +5,7 @@
 
 ### `users`
 
-* `GET /api/users/:userId` - Show user's profile page
+* `GET /api/users/:user_id` - Show user's profile page
 * `POST /api/users` - Create a new user
 
 ### `session`
