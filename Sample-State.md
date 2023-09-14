@@ -16,17 +16,17 @@
            1: {
                 id: 1,
                 userId:  1,
-                content:  'Me think, why waste time say lot word, when few word do trick. When me president they see. They see'
+                body:  'Me think, why waste time say lot word, when few word do trick. When me president they see. They see'
             },
             2: {
                 id: 2,
                 userId: 6,
-                content:  'Hello world!'
+                body:  'Hello world!'
             },
             3: {
                 id: 3,
                 userId: 4,
-                content:  "I miss myspace"
+                body:  "I miss myspace"
             }
         },
         friends: {
