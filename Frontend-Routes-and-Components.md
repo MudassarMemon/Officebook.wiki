@@ -1,5 +1,5 @@
 * `/`
-    *  Splash
+    *  Splash (if logged out)
         * SessionForm
     *  NavBar
     *  MainFeed
