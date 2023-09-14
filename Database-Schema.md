@@ -15,10 +15,10 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-* has_many `posts`
-* has_many `comments`
-* has_many `likes`
-* has_many `friends`
+* has_many `:posts`
+* has_many `:comments`
+* has_many `:likes`
+* has_many `:friends`
 
 ### `posts`
 | column name  | data type | details                        |
@@ -29,9 +29,10 @@
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
-* belongs_to `user`
-* has_many `likes`
-* has_many `comments`
+* belongs_to `:user`
+* `user_id` references `:users`
+* has_many `:likes`
+* has_many `:comments`
 
 ### `comments`
 | column name  | data type | details                        |
@@ -43,8 +44,8 @@
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
-* belongs_to `user`
-* belongs to `post`
+* belongs_to `:user`
+* belongs to `:post`
 
 ### `likes`
 | column name  | data type | details                        |
@@ -57,6 +58,8 @@
 
 * belongs to `user`
 * belongs to `post`
+* `user_id` references `:users`
+* `post_id` references `:posts`
 
 ### `friends`
 | column name  | data type | details                        |
@@ -66,5 +69,7 @@
 | `friend_id`  | bigint    | not null, foreign key, indexed |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
-* belongs_to `user`
-* belongs_to `friend`
+* belongs_to `:user`
+* belongs_to `:friend`
+* `user_id` references `:users`
+* `friend_id` references `:users`
