@@ -1,9 +1,6 @@
-* Logged out?
-
 * `/login`
     * SessionForm
-* Logged In?
-   
+
 * `/`
     *  Splash
     *  NavBar Component
