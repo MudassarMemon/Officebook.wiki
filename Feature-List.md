@@ -1,6 +1,10 @@
+## Description
+Facespace is intended to be a clone of Facebook. 
+
 ### 1. *Hosting:*
    - Render
    - AWS
+   - Users can search for other users
 
 ### 2. *Authentication:*
    - Users can sign up, sign in, and sign out
@@ -25,7 +29,4 @@
    - Users can comment and like posts
    - Users can delete comments and unlike posts
 
-### 7. *Search:*
-   - Users can search for other users
-
-### 8. *Production README:*
+### 7. *Production README:*
