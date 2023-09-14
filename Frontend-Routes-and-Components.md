@@ -10,7 +10,7 @@
              *  CommentsIndexItem
              *  CommentsForm
 
-* `/users/:userId`
+* `/users/:id`
     * NavBar Component
     * Profile Parent Component
         * BioShow
