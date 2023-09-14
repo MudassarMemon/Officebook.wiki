@@ -1,3 +1,8 @@
+## HTML
+* `GET /` - StaticPagesController#FrontendIndex
+
+## API Endpoints
+
 ### `users`
 
 * `GET /api/users/:userId` - Show user's profile page
