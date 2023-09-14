@@ -1,23 +1,19 @@
-* `/login`
-    * SessionForm
-
 * `/`
     *  Splash
-    *  NavBar Component
-    *  MainFeed Parent Component
-         *  PostsForm
-         *  PostsIndex
-             *  CommentsIndexItem
-             *  CommentsForm
+        * SessionForm
+    *  NavBar
+    *  MainFeed
+        *  PostsForm
+        *  PostsIndex
+            *  CommentsIndexItem
+            *  CommentsForm
 
-* `/users/:id`
-    * NavBar Component
-    * Profile Parent Component
-        * BioShow
-        * BioEdit
-        * FriendsIndex
-        * PostsIndex
-        * PostsForm
+    * `/users/:id`
+        * Profile Parent Component
+            * BioShow
+            * BioEdit
+            * FriendsIndex
+            * PostsIndex
+            * PostsForm
             * CommentsIndex
             * CommentsForm
-    
