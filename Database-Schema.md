@@ -19,18 +19,22 @@
 * has_many `:comments`
 * has_many `:likes`
 * has_many `:friends` through `:friend` source `user_id` association in `:friends` table
+* has_one `:feed`
 
 ### `posts`
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | `id`         | bigint    | not null, primary key          |
 | `user_id`    | bigint    | not null, foreign key, indexed |
+| `feed_id`    | bigint    | not null, foreign key, indexed |
 | `body`       | string    | not null                       |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
 * belongs_to `:user`
 * `user_id` references `:users`
+* belongs_to `:feed`
+* `feed_id` references `:feeds`
 * has_many `:likes`
 * has_many `:comments`
 
@@ -44,8 +48,11 @@
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
-* belongs_to `:user`
-* belongs to `:post`
+* belongs to `user`
+* `user_id` references `:users`
+* belongs to `post`
+* `post_id` references `:posts`
+
 
 ### `likes`
 | column name  | data type | details                        |
@@ -57,8 +64,8 @@
 | `updated_at` | datetime  | not null                       |
 
 * belongs to `user`
-* belongs to `post`
 * `user_id` references `:users`
+* belongs to `post`
 * `post_id` references `:posts`
 
 ### `friends`
@@ -69,6 +76,7 @@
 | `friend_id`  | bigint    | not null, foreign key, indexed |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
+
 * belongs_to `:user`
 * belongs_to `:friend`
 * `user_id` references `:users`
