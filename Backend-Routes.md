@@ -5,8 +5,9 @@
 
 ### `users`
 
-* `GET /api/users/:id` - Show user's profile page
-* `POST /api/users` - Create a new user
+* `GET /api/users/:id` - Get user (show)
+* `GET /api/users` - Get all users (index)
+* `POST /api/users` - Create a new user (create)
 
 ### `session`
 
@@ -16,14 +17,13 @@
 
 ### `posts`
 
-* `GET /api/posts` - Shows posts
+* `GET /api/posts` - Shows all posts
 * `POST /api/posts` - Creates post
 * `PATCH /api/posts/:id` - Edits post
 * `DELETE /api/posts/:id` - Destroys post
 
 ### `comments`
 
-* `GET /api/comments` - Shows comments
 * `POST /api/comments` - Creates comment
 * `PATCH /api/comments/:id` - Edits comment
 * `DELETE /api/comments/:id` - Destroys comment
@@ -35,6 +35,5 @@
 
 ### `friends`
 
-* `GET /api/friends` - Shows friends
 * `POST /api/friends` - Creates (Adds) friend
 * `DELETE /api/friends/:id` - Destroys (removes) friend
