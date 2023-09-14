@@ -5,16 +5,18 @@
     * Logged In?
         * `/`
             *  Splash
-            *  NavBar
-            *  MainFeed
+            *  NavBar Component
+            *  MainFeed Parent Component
                 *  PostsForm
                 *  PostsIndex
                     *  CommentsIndexItem
                     *  CommentsForm
 
 * `/users/:userId`
-    * NavBar
-    * Profile Component
+    * NavBar Component
+    * Profile Parent Component
+        * BioShow
+        * BioEdit
         * FriendsIndex
         * PostsIndex
         * PostsForm
