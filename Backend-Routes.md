@@ -13,14 +13,14 @@
 
 * `GET /api/posts` - Shows posts
 * `POST /api/posts` - Creates post
-* `PATCH /api/posts/:post_id` - Updates post
+* `PATCH /api/posts/:post_id` - Edits post
 * `DELETE /api/posts/:post_id` - Destroys post
 
 ### `comments`
 
 * `GET /api/comments` - Shows comments
 * `POST /api/comments` - Creates comment
-* `PATCH /api/comments/:comment_id` - Updates comment
+* `PATCH /api/comments/:comment_id` - Edits comment
 * `DELETE /api/comments/:comment_id` - Destroys comment
 
 ### `likes`
