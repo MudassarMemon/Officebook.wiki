@@ -81,3 +81,13 @@
 * `user_id` references `:users`
 * belongs_to `:friend`
 * `friend_id` references `:users`
+
+### `feeds`
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | bigint    | not null, primary key          |
+| `user_id`    | bigint    | not null, foreign key, indexed |
+
+* belongs_to `:user`
+* `user_id` references `:users`
+* has_many `:posts`
