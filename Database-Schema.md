@@ -78,6 +78,6 @@
 | `updated_at` | datetime  | not null                       |
 
 * belongs_to `:user`
-* belongs_to `:friend`
 * `user_id` references `:users`
+* belongs_to `:friend`
 * `friend_id` references `:users`
