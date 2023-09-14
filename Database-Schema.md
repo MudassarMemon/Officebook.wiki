@@ -32,9 +32,9 @@
 | `updated_at` | datetime  | not null                       |
 
 * belongs_to `:user`
-* `user_id` references `:users`
+    * `user_id` references `:users`
 * belongs_to `:feed`
-* `feed_id` references `:feeds`
+    * `feed_id` references `:feeds`
 * has_many `:likes`
 * has_many `:comments`
 
@@ -49,9 +49,9 @@
 | `updated_at` | datetime  | not null                       |
 
 * belongs to `user`
-* `user_id` references `:users`
+    * `user_id` references `:users`
 * belongs to `post`
-* `post_id` references `:posts`
+    * `post_id` references `:posts`
 
 
 ### `likes`
@@ -64,9 +64,9 @@
 | `updated_at` | datetime  | not null                       |
 
 * belongs to `user`
-* `user_id` references `:users`
+    * `user_id` references `:users`
 * belongs to `post`
-* `post_id` references `:posts`
+    * `post_id` references `:posts`
 
 ### `friends`
 | column name  | data type | details                        |
@@ -78,9 +78,9 @@
 | `updated_at` | datetime  | not null                       |
 
 * belongs_to `:user`
-* `user_id` references `:users`
+    * `user_id` references `:users`
 * belongs_to `:friend`
-* `friend_id` references `:users`
+    * `friend_id` references `:users`
 
 ### `feeds`
 | column name  | data type | details                        |
@@ -89,5 +89,5 @@
 | `user_id`    | bigint    | not null, foreign key, indexed |
 
 * belongs_to `:user`
-* `user_id` references `:users`
+    * `user_id` references `:users`
 * has_many `:posts`
