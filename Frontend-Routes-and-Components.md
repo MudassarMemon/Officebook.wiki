@@ -1,16 +1,17 @@
+* Logged out?
+
+* `/login`
+    * SessionForm
+* Logged In?
+   
 * `/`
-    * Logged out?
-        * `/login`
-            * SessionForm
-    * Logged In?
-        * `/`
-            *  Splash
-            *  NavBar Component
-            *  MainFeed Parent Component
-                *  PostsForm
-                *  PostsIndex
-                    *  CommentsIndexItem
-                    *  CommentsForm
+    *  Splash
+    *  NavBar Component
+    *  MainFeed Parent Component
+         *  PostsForm
+         *  PostsIndex
+             *  CommentsIndexItem
+             *  CommentsForm
 
 * `/users/:userId`
     * NavBar Component
