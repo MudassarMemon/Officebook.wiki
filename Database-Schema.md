@@ -24,13 +24,13 @@
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | `id`         | bigint    | not null, primary key          |
-| `user_id`    | bigint    | not null, foreign key, indexed |
+| `author_id`  | bigint    | not null, foreign key, indexed |
 | `body`       | string    | not null                       |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
 * belongs_to `:user`
-    * `user_id` references `:users`
+    * `author_id` references `:users`
 * has_many `:likes`
 * has_many `:comments`
 
