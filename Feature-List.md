@@ -1,5 +1,5 @@
 ## Description
-Facespace is intended to be a clone of Facebook. The clone will implement the "feed" functionality of Facebook which will allow a user to create and comments, posts, and likes. The user will have their personal feed synchronized with the main feed. Additionally, users will be able add friends and communicate with their friends through their friends feeds.
+Officespace is intended to be a clone of Facebook. The clone will implement the "feed" functionality of Facebook which will allow a user to create and comments, posts, and likes. The user will have their personal feed synchronized with the main feed. Additionally, users will be able add friends and communicate with their friends through their friends feeds.
 
 ### 1. *Hosting:*
    - Render
