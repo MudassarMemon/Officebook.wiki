@@ -4,7 +4,6 @@ Officespace is intended to be a clone of Facebook. The clone will implement the 
 ### 1. *Hosting:*
    - Heroku
    - AWS
-   - Users can search for other users
 
 ### 2. *Authentication: (2 days)*
    - Users can sign up, sign in, and sign out
@@ -29,4 +28,7 @@ Officespace is intended to be a clone of Facebook. The clone will implement the 
    - Users can comment and like posts
    - Users can delete comments and unlike posts
 
-### 7. *Production README: (1 day)*
+### 7. *Search (1 day)*
+   - Users can search for other users
+
+### 8. *Production README: (1 day)*
